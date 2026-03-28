@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Dieu khien AI open graph image">
+  <rect width="1200" height="630" fill="#f9f8f8" />
+  <rect x="52" y="52" width="1096" height="526" rx="36" fill="#fcfbfb" stroke="#e6dfdb" stroke-width="2" />
+  <rect x="96" y="96" width="1008" height="438" rx="28" fill="#f4efeb" />
+  <text x="120" y="190" fill="#92400E" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">
+    Khoa hoc truc tiep cho nguoi co chuyen mon sau
+  </text>
+  <text x="120" y="280" fill="#15110e" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">
+    Lam duoc nhieu hon ma khong danh mat
+  </text>
+  <text x="120" y="352" fill="#15110e" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">
+    thoi gian cho gia dinh va cho chinh minh.
+  </text>
+  <text x="120" y="436" fill="#4d4038" font-family="Segoe UI, Arial, sans-serif" font-size="28">
+    Dieu khien AI giup ban tu duy, giao viec va tuong tac voi AI theo cach truong thanh hon.
+  </text>
+  <rect x="120" y="476" width="328" height="62" rx="16" fill="#92400E" />
+  <text x="156" y="516" fill="#fcfbfb" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">
+    Dieu khien AI
+  </text>
+  <circle cx="1016" cy="164" r="52" fill="#f1eff5" />
+  <circle cx="1048" cy="224" r="82" fill="#400e92" opacity="0.12" />
+  <circle cx="958" cy="258" r="34" fill="#92400E" opacity="0.16" />
+</svg>
